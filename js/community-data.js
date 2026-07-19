@@ -1,0 +1,8 @@
+window.COMMUNITY_POSTS = [
+  {id:"post-01",category:"Recommendation",title:"おすすめの地元バンドを教えてください",author:"Campus Listener",date:"2026-07-04",excerpt:"地域で活動する、まだ知られていないバンドを探しています。",body:"学園祭の選曲企画に向けて、地元で活動するバンドを知りたいです。公式サイトや公式SNSがあれば、あわせて教えてください。\n\nこれは将来の機能を検討するためのサンプル投稿です。",replies:3,state:"情報募集中",tags:["地元","バンド"]},
+  {id:"post-02",category:"Event",title:"学園祭ライブの出演者を探しています",author:"Festival Crew",date:"2026-07-03",excerpt:"学生企画の小さなステージを一緒につくる出演者の募集例です。",body:"ジャンルを限定せず、学生や地域のミュージシャンが出演できるステージを想定しています。詳細条件は未定です。\n\n実際の募集ではありません。",replies:5,state:"サンプル",tags:["学園祭","ライブ"]},
+  {id:"post-03",category:"Video",title:"ミュージックビデオの撮影を手伝いたいです",author:"Frame Student",date:"2026-07-02",excerpt:"映像を学ぶ学生とミュージシャンが出会う場のサンプルです。",body:"撮影や編集を学びながら、音楽作品づくりに参加してみたい人の投稿例です。ポートフォリオや条件の確認を経てつながる仕組みを検討します。",replies:2,state:"検討中",tags:["映像","撮影"]},
+  {id:"post-04",category:"Member Wanted",title:"ベーシストを募集しています",author:"Practice Room 4",date:"2026-07-01",excerpt:"学内バンドのメンバー募集を想定した見本です。",body:"週末に練習するオリジナルバンド、という想定の投稿です。安全な募集方法や連絡手段を検討するためのサンプルで、現在は応募できません。",replies:4,state:"利用不可",tags:["メンバー","ベース"]},
+  {id:"post-05",category:"Recommendation",title:"このバンドを知っている人はいませんか",author:"Record Hunter",date:"2026-06-30",excerpt:"偶然聴いた音楽について情報交換する投稿の見本です。",body:"イベントで聴いたバンドについて、公式情報を探すための投稿例です。誤情報や個人情報を扱わない運用を前提にしています。",replies:1,state:"情報募集中",tags:["情報","ライブ"]},
+  {id:"post-06",category:"Artwork",title:"ジャケット制作でコラボしたいです",author:"Design Desk",date:"2026-06-29",excerpt:"デザインを学ぶ学生と音楽制作者の協働を想定しています。",body:"グラフィック制作を学ぶ学生が、許諾や利用範囲を確認しながら作品づくりに参加する場のサンプルです。実際の依頼受付は行っていません。",replies:2,state:"検討中",tags:["デザイン","コラボ"]}
+];
